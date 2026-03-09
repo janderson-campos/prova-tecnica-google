@@ -1,20 +1,10 @@
-Desafio Técnico (15 minutos) – Wireframe de Baixa Fidelidade
-
-Crie um wireframe de baixa fidelidade da tela principal do Instagram utilizando o Figma.
-
-O objetivo é representar a estrutura básica da interface, utilizando apenas formas simples (retângulos, círculos e linhas), sem aplicar cores, imagens ou detalhes visuais avançados.
-
-A tela deve incluir os seguintes elementos principais:
-
-Barra superior com logotipo e ícones
-
-Área de stories com perfis circulares
-
-Feed de publicações
-
-Ícones de interação (curtir, comentar, compartilhar e salvar)
-
-Barra de navegação inferior
-
-
-O foco do exercício é avaliar a organização da interface, hierarquia de informações e compreensão da estrutura de um aplicativo mobile.
+Exercício: Sequência de Fibonacci (versão simples)
+Faça um programa que:
+- Peça ao usuário um número inteiro n.
+- Mostre na tela os n primeiros números da sequência de Fibonacci.
+A sequência funciona assim:
+- O primeiro número é 0
+- O segundo número é 1
+- A partir daí, cada número é a soma dos dois anteriores.
+Exemplo:
+Se o usuário digitar 5, o programa deve mostrar:
